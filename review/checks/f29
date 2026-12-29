@@ -1,0 +1,19 @@
+
+> viral@1.0.0 build
+> tsc --noEmit && vite build --outDir dist/client && node -e "const fs=require('node:fs');fs.mkdirSync('dist/server',{recursive:true});fs.copyFileSync('worker.js','dist/server/index.js')"
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 22 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/client/index.html                  28.20 kB │ gzip:   8.32 kB
+dist/client/assets/index-bm-cGaZU.css   60.29 kB │ gzip:  14.24 kB
+dist/client/assets/index-B_VMXCIN.js    21.86 kB │ gzip:   8.91 kB
+dist/client/assets/scene-CklJ3yqE.js   582.90 kB │ gzip: 160.15 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 2.35s

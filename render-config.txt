@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: viral-theory
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist/client
+    headers:
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+      - path: /light/*
+        name: Cache-Control
+        value: public, max-age=86400, stale-while-revalidate=604800
+      - path: /worlds/*
+        name: Cache-Control
+        value: public, max-age=86400, stale-while-revalidate=604800
+      - path: /fonts/*
+        name: Cache-Control
+        value: public, max-age=604800
+      - path: /*28.webp
+        name: Cache-Control
+        value: public, max-age=604800
+      - path: /*.jpg
+        name: Cache-Control
+        value: public, max-age=86400, stale-while-revalidate=604800
+      - path: /*.mp4
+        name: Cache-Control
+        value: public, max-age=86400, stale-while-revalidate=604800

@@ -11,640 +11,455 @@
       name="description"
       content="We’re The Viral Theory, a marketing agency that pairs hard numbers with real human feeling, so your brand doesn’t just get seen. It gets remembered."
     />
-    <link
-      rel="canonical"
-      href="https://the-viral-theory.persistentnorth1024.chatgpt.site/"
-    />
+    <link rel="canonical" href="https://viral-theory.onrender.com/" />
+    <link rel="preload" as="image" href="/layer28.webp" media="(min-width:1101px) and (orientation:landscape)" />
     <link rel="stylesheet" href="/style.css" />
-    <link rel="icon" href="/orbit.svg" />
+    <link rel="icon" href="/mark.svg" />
   </head>
   <body>
-    <canvas aria-hidden="true"></canvas>
-    <header>
-      <a href="#sun" aria-label="The Viral Theory"
-        ><img width="52" src="/orbit.svg" alt="" /></a
-      ><button id="menu">
-        Menu
-        <svg width="20" height="14">
-          <path stroke="currentColor" d="M0 4h20M5 10h15" />
-        </svg>
-      </button>
-    </header>
-    <div id="targets"></div>
-    <div id="dock">
-      <button id="pause" aria-label="Pause motion">Ⅱ</button
-      ><button id="explore">
-        <svg width="20" height="20" fill="none" stroke="#ffc66d">
-          <circle cx="10" cy="10" r="5" />
-          <ellipse
-            cx="10"
-            cy="10"
-            rx="10"
-            ry="3"
-            transform="rotate(-35 10 10)"
-          />
-        </svg>
-        Explore planets</button
-      ><button id="full" aria-label="Full screen">
-        <svg width="18" height="18" stroke="currentColor" fill="none">
-          <path d="M1 6V1H6M12 1H17V6M17 12V17H12M6 17H1V12" />
-        </svg>
-      </button>
+<dialog id="guide" aria-labelledby="welcome">
+<img src="/worlds/saturn.webp" alt="">
+<h2 id="welcome">How to <em>explore</em></h2>
+<ol><li><b>Choose a destination</b><span id="instructions"></span></li>
+<li><b>Scroll for details</b>Read the full section, then choose Back to return.</li>
+<li><b>Jump straight in</b>Open Menu to find services, contact us or revisit this guide.</li></ol>
+<button id="begin" autofocus>Start exploring &nbsp; →</button></dialog>
+    <div id="cinema" hidden>
+      <video
+        playsinline
+        muted
+        preload="none"
+        aria-label="Big Bang, galaxies and the Milky Way"
+      ></video
+      ><div id="signature"><img
+        src="/client.svg"
+        alt="Adarsh Tiwari Ventures. The Viral Theory. What you see we create."
+      /></div><button type="button">Skip intro</button>
     </div>
-    <main>
-      <button id="back">× &nbsp; Back</button>
-      <article id="sun">
-        <small>Sun</small>
-        <details class="facts">
-          <summary>Sun facts</summary>
-          <dl>
-            <div>
-              <dt>Object type</dt>
-              <dd>Star</dd>
-            </div>
-            <div>
-              <dt>NASA Eyes model radius</dt>
-              <dd>695,500 km</dd>
-            </div>
-          </dl>
-          <div>
-            Sources ·
-            <a
-              href="https://eyes.nasa.gov/apps/solar-system/#/home"
-              target="_blank"
-              rel="noopener"
-              >NASA Eyes</a
-            >
-          </div>
-        </details>
-        <h1>Data finds your people. Emotion wins them.</h1>
-        <p>
-          We’re The Viral Theory, a marketing agency that pairs hard numbers
-          with real human feeling, so your brand doesn’t just get seen. It gets
-          remembered.
-        </p>
-        <a class="cta" href="#pluto">Start Your Growth Story</a>
-        <a href="#services">See What We Do</a>
-      </article>
-      <article id="mercury">
-        <small>Mercury</small>
-        <details class="facts">
-          <summary>Mercury facts</summary>
-          <dl>
-            <div>
-              <dt>Object type</dt>
-              <dd>Planet</dd>
-            </div>
-            <div>
-              <dt>NASA Eyes model radius</dt>
-              <dd>2,439.4 km</dd>
-            </div>
-            <div>
-              <dt>Orbit around the Sun</dt>
-              <dd>88 Earth days</dd>
-            </div>
-          </dl>
-          <div>
-            Sources ·
-            <a
-              href="https://eyes.nasa.gov/apps/solar-system/#/home"
-              target="_blank"
-              rel="noopener"
-              >NASA Eyes</a
-            >
-            ·
-            <a
-              href="https://ssd.jpl.nasa.gov/planets/phys_par.html"
-              target="_blank"
-              rel="noopener"
-              >JPL orbital data</a
-            >
-          </div>
-        </details>
-        <h2>Social Media Marketing</h2>
-        <h3>Content people actually stop for.</h3>
-        <p>
-          We create posts and stories that feel at home on every platform and
-          sound like a person, not a brand.
-        </p>
-        <ul>
-          <li>Content strategy and monthly calendars</li>
-          <li>Reels, posts, stories and community management</li>
-          <li>Creator and influencer collaborations</li>
-          <li>Engagement and growth reports</li>
-        </ul>
-        <a class="cta" href="#pluto">Let’s Talk</a>
-      </article>
-      <article id="venus">
-        <small>Venus</small>
-        <details class="facts">
-          <summary>Venus facts</summary>
-          <dl>
-            <div>
-              <dt>Object type</dt>
-              <dd>Planet</dd>
-            </div>
-            <div>
-              <dt>NASA Eyes model radius</dt>
-              <dd>6,051.8 km</dd>
-            </div>
-            <div>
-              <dt>Orbit around the Sun</dt>
-              <dd>225 Earth days</dd>
-            </div>
-          </dl>
-          <div>
-            Sources ·
-            <a
-              href="https://eyes.nasa.gov/apps/solar-system/#/home"
-              target="_blank"
-              rel="noopener"
-              >NASA Eyes</a
-            >
-            ·
-            <a
-              href="https://ssd.jpl.nasa.gov/planets/phys_par.html"
-              target="_blank"
-              rel="noopener"
-              >JPL orbital data</a
-            >
-          </div>
-        </details>
-        <h2>Design &amp; Print Media</h2>
-        <h3>Design that makes people pause.</h3>
-        <p>
-          Good design is felt before it is understood. We make every visual
-          worth remembering.
-        </p>
-        <ul>
-          <li>Brochures, packaging, posters and signage</li>
-          <li>Brand kits and marketing collateral</li>
-          <li>Social creatives and ad designs</li>
-          <li>Print-ready files and production support</li>
-        </ul>
-        <a class="cta" href="#pluto">Let’s Talk</a>
-      </article>
-      <article id="earth">
-        <small>Earth</small>
-        <details class="facts">
-          <summary>Earth facts</summary>
-          <dl>
-            <div>
-              <dt>Object type</dt>
-              <dd>Planet</dd>
-            </div>
-            <div>
-              <dt>NASA Eyes model radius</dt>
-              <dd>6,378.1 km</dd>
-            </div>
-            <div>
-              <dt>Orbit around the Sun</dt>
-              <dd>1 Earth year</dd>
-            </div>
-          </dl>
-          <div>
-            Sources ·
-            <a
-              href="https://eyes.nasa.gov/apps/solar-system/#/home"
-              target="_blank"
-              rel="noopener"
-              >NASA Eyes</a
-            >
-            ·
-            <a
-              href="https://ssd.jpl.nasa.gov/planets/phys_par.html"
-              target="_blank"
-              rel="noopener"
-              >JPL orbital data</a
-            >
-          </div>
-        </details>
-        <h2>Tech Development</h2>
-        <h3>Websites that feel good and convert.</h3>
-        <p>
-          Your website is often the first handshake. We build it fast, simple
-          and easy to trust.
-        </p>
-        <ul>
-          <li>Mobile-first website design and development</li>
-          <li>Landing pages and online stores</li>
-          <li>CRM, analytics and automation set-up</li>
-          <li>Ongoing maintenance and improvements</li>
-        </ul>
-        <a class="cta" href="#pluto">Let’s Talk</a>
-      </article>
-      <article id="mars">
-        <small>Mars</small>
-        <details class="facts">
-          <summary>Mars facts</summary>
-          <dl>
-            <div>
-              <dt>Object type</dt>
-              <dd>Planet</dd>
-            </div>
-            <div>
-              <dt>NASA Eyes model radius</dt>
-              <dd>3,396.2 km</dd>
-            </div>
-            <div>
-              <dt>Orbit around the Sun</dt>
-              <dd>1.88 Earth years</dd>
-            </div>
-          </dl>
-          <div>
-            Sources ·
-            <a
-              href="https://eyes.nasa.gov/apps/solar-system/#/home"
-              target="_blank"
-              rel="noopener"
-              >NASA Eyes</a
-            >
-            ·
-            <a
-              href="https://ssd.jpl.nasa.gov/planets/phys_par.html"
-              target="_blank"
-              rel="noopener"
-              >JPL orbital data</a
-            >
-          </div>
-        </details>
-        <h2>Branding &amp; Strategy</h2>
-        <h3>Become a brand people believe in.</h3>
-        <p>
-          Before the logo and the colours, we work out who you are and why
-          anyone should care.
-        </p>
-        <ul>
-          <li>Brand positioning, voice and messaging</li>
-          <li>Logo and visual identity</li>
-          <li>Market, competitor and audience research</li>
-          <li>Go-to-market and growth roadmaps</li>
-        </ul>
-        <a class="cta" href="#pluto">Let’s Talk</a>
-      </article>
-      <article id="jupiter">
-        <small>Jupiter</small>
-        <details class="facts">
-          <summary>Jupiter facts</summary>
-          <dl>
-            <div>
-              <dt>Object type</dt>
-              <dd>Planet</dd>
-            </div>
-            <div>
-              <dt>NASA Eyes model radius</dt>
-              <dd>71,492 km</dd>
-            </div>
-            <div>
-              <dt>Orbit around the Sun</dt>
-              <dd>11.86 Earth years</dd>
-            </div>
-          </dl>
-          <div>
-            Sources ·
-            <a
-              href="https://eyes.nasa.gov/apps/solar-system/#/home"
-              target="_blank"
-              rel="noopener"
-              >NASA Eyes</a
-            >
-            ·
-            <a
-              href="https://ssd.jpl.nasa.gov/planets/phys_par.html"
-              target="_blank"
-              rel="noopener"
-              >JPL orbital data</a
-            >
-          </div>
-        </details>
-        <h2>Performance Marketing</h2>
-        <h3>Every rupee tracked. Every result explained.</h3>
-        <p>
-          We run ads that are tested, measured and honestly reported, so you
-          always know where your money went.
-        </p>
-        <ul>
-          <li>Meta, Google and YouTube campaigns</li>
-          <li>Audience targeting and A/B testing</li>
-          <li>Conversion tracking and funnel optimisation</li>
-          <li>Clear reporting on ROI and ROAS</li>
-        </ul>
-        <a class="cta" href="#pluto">Let’s Talk</a>
-      </article>
-      <article id="saturn">
-        <small>Saturn</small>
-        <details class="facts">
-          <summary>Saturn facts</summary>
-          <dl>
-            <div>
-              <dt>Object type</dt>
-              <dd>Planet</dd>
-            </div>
-            <div>
-              <dt>NASA Eyes model radius</dt>
-              <dd>60,268 km</dd>
-            </div>
-            <div>
-              <dt>Orbit around the Sun</dt>
-              <dd>29.45 Earth years</dd>
-            </div>
-          </dl>
-          <div>
-            Sources ·
-            <a
-              href="https://eyes.nasa.gov/apps/solar-system/#/home"
-              target="_blank"
-              rel="noopener"
-              >NASA Eyes</a
-            >
-            ·
-            <a
-              href="https://ssd.jpl.nasa.gov/planets/phys_par.html"
-              target="_blank"
-              rel="noopener"
-              >JPL orbital data</a
-            >
-          </div>
-        </details>
-        <h2>SEO</h2>
-        <h3>Be there when they go looking.</h3>
-        <p>
-          People are already searching for what you offer. We help them find you
-          instead of someone else.
-        </p>
-        <ul>
-          <li>Keyword research and search-intent mapping</li>
-          <li>On-page and technical SEO</li>
-          <li>Content and blog strategy</li>
-          <li>Local SEO and Google Business Profile</li>
-        </ul>
-        <a class="cta" href="#pluto">Let’s Talk</a>
-      </article>
-      <article id="uranus">
-        <small>Uranus</small>
-        <details class="facts">
-          <summary>Uranus facts</summary>
-          <dl>
-            <div>
-              <dt>Object type</dt>
-              <dd>Planet</dd>
-            </div>
-            <div>
-              <dt>NASA Eyes model radius</dt>
-              <dd>25,559 km</dd>
-            </div>
-            <div>
-              <dt>Orbit around the Sun</dt>
-              <dd>84.02 Earth years</dd>
-            </div>
-          </dl>
-          <div>
-            Sources ·
-            <a
-              href="https://eyes.nasa.gov/apps/solar-system/#/home"
-              target="_blank"
-              rel="noopener"
-              >NASA Eyes</a
-            >
-            ·
-            <a
-              href="https://ssd.jpl.nasa.gov/planets/phys_par.html"
-              target="_blank"
-              rel="noopener"
-              >JPL orbital data</a
-            >
-          </div>
-        </details>
-        <h2>Customised Solutions</h2>
-        <h3>Your goals are unique. Your plan should be too.</h3>
-        <p>
-          Not every business fits a package. Tell us where you are and where you
-          want to be, and we’ll build the path.
-        </p>
-        <ul>
-          <li>Tailor-made plans for your stage and budget</li>
-          <li>Mix-and-match combinations of our services</li>
-          <li>Marketing consulting and brand audits</li>
-          <li>Hands-on support for launches and rebrands</li>
-        </ul>
-        <a class="cta" href="#pluto">Let’s Talk</a>
-      </article>
-      <article id="neptune">
-        <small>Neptune</small>
-        <details class="facts">
-          <summary>Neptune facts</summary>
-          <dl>
-            <div>
-              <dt>Object type</dt>
-              <dd>Planet</dd>
-            </div>
-            <div>
-              <dt>NASA Eyes model radius</dt>
-              <dd>24,764 km</dd>
-            </div>
-            <div>
-              <dt>Orbit around the Sun</dt>
-              <dd>164.79 Earth years</dd>
-            </div>
-          </dl>
-          <div>
-            Sources ·
-            <a
-              href="https://eyes.nasa.gov/apps/solar-system/#/home"
-              target="_blank"
-              rel="noopener"
-              >NASA Eyes</a
-            >
-            ·
-            <a
-              href="https://ssd.jpl.nasa.gov/planets/phys_par.html"
-              target="_blank"
-              rel="noopener"
-              >JPL orbital data</a
-            >
-          </div>
-        </details>
-        <h2>Marketing is about people. We never forget that.</h2>
-        <p>
-          Somewhere in the rush of dashboards, automation and AI, marketing
-          started to forget who it was for. Behind every click, every scroll and
-          every purchase is a person who felt something first.
-        </p>
-        <p>
-          At The Viral Theory, we love data. We use it to plan, to test and to
-          prove what’s working. But we’ve learned that numbers only tell you
-          what people did. To understand why they did it, you have to understand
-          how they feel. That is where we begin.
-        </p>
-        <p>
-          Most agencies do it differently. They chase whatever is trending this
-          week, or copy what worked for another brand and hope it works again.
-          We’ve seen how that story usually ends:
-        </p>
-        <p>
-          1. Borrowed success rarely repeats. What worked for someone else was
-          built for their product and their people, not yours.
-        </p>
-        <p>
-          2. Every product has its own story. You can’t market something well
-          until you truly understand it.
-        </p>
-        <p>
-          3. Data alone leaves out half the picture. Numbers show what people
-          respond to. Emotion explains why.
-        </p>
-        <p>
-          So we do it the slower, more honest way. Every plan we make is built
-          around your brand, backed by evidence, and shaped by what your
-          audience actually feels.
-        </p>
-        <h2 id="why">Where data meets emotion.</h2>
-        <p>
-          Plenty of agencies can post content and run ads. What we offer is
-          marketing that feels right to your audience and is checked against
-          real numbers. Here is how we work.
-        </p>
-        <h3>How we work</h3>
-        <p>
-          1. Understand. We start by listening: your product, your industry and
-          the people you want to reach.
-        </p>
-        <p>
-          2. Discover. We look for the place where your product and your
-          audience fit best, and let the data guide us there.
-        </p>
-        <p>
-          3. Ideate. We come up with several ways to tell your story, and test
-          them before we commit.
-        </p>
-        <p>
-          4. Evolve. We launch, watch closely and keep improving. A campaign is
-          never really finished.
-        </p>
+    <div id="experience">
+      <canvas aria-hidden="true"></canvas>
+      <header>
+        <img src="/client.svg" alt="The Viral Theory — What you see we create" width="112" />
+        <nav class="shortcuts" aria-label="Quick links">
+          <a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a>
+        </nav><button
+          id="menu"
+        >
+          Menu
+          <svg width="20" height="14">
+            <path stroke="currentColor" d="M0 4h20M5 10h15" />
+          </svg>
+        </button>
+      </header>
+      <div id="targets"></div>
+      <div id="dock" role="contentinfo">
+        <button id="pause" aria-label="Pause motion">Ⅱ</button>
+        <button id="explore">Overview</button>
+        <nav class="networks" aria-label="Social media"><a aria-label="Contact Us" href="#contact"><img alt="" src="/icons/envelope.svg"></a><a aria-label="Instagram" href="#"><img alt="" src="/icons/instagram.svg"></a><a aria-label="Facebook" href="#"><img alt="" src="/icons/facebook-f.svg"></a><a aria-label="LinkedIn" href="#"><img alt="" src="/icons/linkedin-in.svg"></a></nav>
+        <button id="full" aria-label="Full screen">
+          <svg width="18" height="18" stroke="currentColor" fill="none">
+            <path d="M1 6V1H6M12 1H17V6M17 12V17H12M6 17H1V12" />
+          </svg>
+        </button>
+      </div>
+      <main>
+        <button id="back">× &nbsp; Back</button>
+        <article id="about" data-world="sun" data-title="About Us">
+<small>About Us</small>
+
+          <h2>Marketing is about people. We never forget that.</h2>
+          <p>
+            Somewhere in the rush of dashboards, automation and AI, marketing
+            started to forget who it was for. Behind every click, every scroll
+            and every purchase is a person who felt something first.
+          </p>
+          <p>
+            At The Viral Theory, we love data. We use it to plan, to test and to
+            prove what’s working. But we’ve learned that numbers only tell you
+            what people did. To understand why they did it, you have to
+            understand how they feel. That is where we begin.
+          </p>
+          <p>
+            Most agencies do it differently. They chase whatever is trending
+            this week, or copy what worked for another brand and hope it works
+            again. We’ve seen how that story usually ends:
+          </p>
+          <p>
+            1. Borrowed success rarely repeats. What worked for someone else was
+            built for their product and their people, not yours.
+          </p>
+          <p>
+            2. Every product has its own story. You can’t market something well
+            until you truly understand it.
+          </p>
+          <p>
+            3. Data alone leaves out half the picture. Numbers show what people
+            respond to. Emotion explains why.
+          </p>
+          <p>
+            So we do it the slower, more honest way. Every plan we make is built
+            around your brand, backed by evidence, and shaped by what your
+            audience actually feels.
+          </p>
+          <a class="cta" href="#why">Why Us?</a>
+
+</article>
+<article id="services" data-world="mercury" data-title="Services">
+<small>Services</small>
+
+          <h2>What we do</h2>
+          <p>Everything your brand needs to be noticed, trusted and chosen.</p>
+          <nav class="categories" aria-label="Service categories">
+            <a href="#offline">Physical Services</a
+            ><a href="#digital">Digital Services</a>
+          </nav>
+        
+
+</article>
+<article id="why" data-world="venus" data-title="Why Us?">
+<small>Why Us?</small>
+<h2>Where data meets emotion.</h2>
+          <p>
+            Plenty of agencies can post content and run ads. What we offer is
+            marketing that feels right to your audience and is checked against
+            real numbers. Here is how we work.
+          </p>
+          <nav class="categories" aria-label="Service categories">
+            <a href="#offline">Physical Services</a
+            ><a href="#digital">Digital Services</a>
+          </nav>
         <h3>Why brands choose us</h3>
-        <p>
-          Decisions backed by data. We measure everything and act on what the
-          numbers say.
-        </p>
-        <p>
-          Creativity led by emotion. We shape every campaign around what your
-          audience feels, not just what they click.
-        </p>
-        <p>
-          Never copy-paste. No templates and no borrowed playbooks. Every plan
-          starts with your product.
-        </p>
-        <p>
-          Always evolving. We test, learn and improve, so your results keep
-          growing.
-        </p>
-        <a class="cta" href="#pluto">Let’s Talk</a>
-      </article>
-      <article id="pluto">
-        <small>Pluto</small>
-        <details class="facts">
-          <summary>Pluto facts</summary>
-          <dl>
-            <div>
-              <dt>Object type</dt>
-              <dd>Dwarf planet</dd>
-            </div>
-            <div>
-              <dt>NASA Eyes model radius</dt>
-              <dd>1,187 km</dd>
-            </div>
-            <div>
-              <dt>Orbit around the Sun</dt>
-              <dd>247.92 Earth years</dd>
-            </div>
-          </dl>
-          <div>
-            Sources ·
-            <a
-              href="https://eyes.nasa.gov/apps/solar-system/#/home"
-              target="_blank"
-              rel="noopener"
-              >NASA Eyes</a
-            >
-            ·
-            <a
-              href="https://ssd.jpl.nasa.gov/planets/phys_par.html"
-              target="_blank"
-              rel="noopener"
-              >JPL orbital data</a
-            >
+          <p>
+            Decisions backed by data. We measure everything and act on what the
+            numbers say.
+          </p>
+          <p>
+            Creativity led by emotion. We shape every campaign around what your
+            audience feels, not just what they click.
+          </p>
+          <p>
+            Never copy-paste. No templates and no borrowed playbooks. Every plan
+            starts with your product.
+          </p>
+          <p>
+            Always evolving. We test, learn and improve, so your results keep
+            growing.
+          </p>
+          <a class="cta" href="#contact">Let’s Talk</a>
+        
+
+</article>
+<article id="contact" data-world="earth" data-title="Contact Us">
+<small>Contact Us</small>
+
+          <h2>Have a brand you believe in? Let’s grow it together.</h2>
+          <p>Tell us your story. We’ll show you where it can go.</p>
+          <form>
+            <label
+              >Name<input
+                name="name"
+                required
+                maxlength="100"
+                autocomplete="name" /></label
+            ><label
+              >Email<input
+                name="email"
+                type="email"
+                required
+                maxlength="254"
+                autocomplete="email" /></label
+            ><label
+              >Message<textarea
+                name="message"
+                required
+                maxlength="3000"
+              ></textarea></label
+            ><input hidden name="website" tabindex="-1" /><button class="cta">
+              Let’s Talk</button
+            ><output role="status"></output>
+          </form>
+        
+
+</article>
+<article id="process" data-world="mars" data-title="Our Process">
+<small>Our Process</small>
+<h2>How we work</h2>
+          <p>
+            1. Understand. We start by listening: your product, your industry
+            and the people you want to reach.
+          </p>
+          <p>
+            2. Discover. We look for the place where your product and your
+            audience fit best, and let the data guide us there.
+          </p>
+          <p>
+            3. Ideate. We come up with several ways to tell your story, and test
+            them before we commit.
+          </p>
+          <p>
+            4. Evolve. We launch, watch closely and keep improving. A campaign
+            is never really finished.
+          </p>
+          <a class="cta" href="#contact">Let’s Talk</a>
+
+</article>
+<article id="offline" data-world="jupiter" data-title="Physical Services" class="category">
+<small>Offline Services</small>
+
+          
+          <h2>Physical / Offline Services</h2>
+          <p>Tell us who you want to reach, where they travel and what you want them to do. We’ll shape the locations, formats and timing around your brief and budget.</p>
+          <nav class="serviceIndex" aria-label="Physical services"></nav>
+          <section class="offer" data-part="print">
+            <h2 class="serviceTitle">Design &amp; Print Media</h2>
+            <h3>Design that makes people pause.</h3>
+            <p>
+              Good design is felt before it is understood. We make every visual
+              worth remembering.
+            </p>
+            <ul>
+              <li>Brochures, packaging, posters and signage</li>
+              <li>Brand kits and marketing collateral</li>
+              <li>Social creatives and ad designs</li>
+              <li>Print-ready files and production support</li>
+            </ul>
+          </section>
+          <section class="offer" data-part="brand">
+            <h2 class="serviceTitle">Branding &amp; Strategy</h2>
+            <h3>Become a brand people believe in.</h3>
+            <p>
+              Before the logo and the colours, we work out who you are and why
+              anyone should care.
+            </p>
+            <ul>
+              <li>Brand positioning, voice and messaging</li>
+              <li>Logo and visual identity</li>
+              <li>Market, competitor and audience research</li>
+              <li>Go-to-market and growth roadmaps</li>
+            </ul>
+          </section>
+          <section class="offer outdoor" data-part="hoardings">
+            <h2 class="serviceTitle">Large Format Hoardings (Static &amp; Digital)</h2>
+            <div class="art"><img class="illustration" loading="lazy" decoding="async" width="620" height="306" src="/outdoor/hoardings.webp" alt="Wide illuminated billboard above a city street"></div>
+            <p class="summary">High-impact static and digital billboards across major city corridors and highways for broad brand awareness.</p>
+            <p>Large format hoardings remain the anchor medium for mass visibility. Positioned along busy arterial roads, highway approaches, and commercial hubs, they give your brand bold scale for product launches, retail promotions, and sustained market presence. We coordinate both traditional flex/vinyl hoardings (non-lit and illuminated) and digital LED hoarding slots—including custom creative extensions and 3D-style cut-outs where formats permit.</p>
+            <h3>Key Highlights</h3>
+            <ul><li><strong>High-Visibility Placements:</strong> Selected around traffic flow, sightlines, and dwell time rather than random availability.</li><li><strong>Static &amp; Digital Formats:</strong> Options spanning standard lit/non-lit billboards and dynamic digital OOH screens.</li><li><strong>Creative &amp; Production Ready:</strong> End-to-end support from sizing specifications and pre-installation mockups to weather-ready printing and mounting.</li></ul>
+            <p class="best"><strong>Best For:</strong> Brand launches, real estate projects, retail openings, healthcare, and seasonal citywide pushes.</p>
+          </section>
+          <section class="offer outdoor" data-part="unipoles">
+            <h2 class="serviceTitle">Unipoles</h2>
+            <div class="art"><img class="illustration" loading="lazy" decoding="async" width="620" height="306" src="/outdoor/unipoles.webp" alt="Elevated billboard on a single column at a junction"></div>
+            <p class="summary">Standalone elevated structures at busy junctions offering clutter-free, single-brand focus.</p>
+            <p>Unlike crowded rooftop or multi-board clusters, unipoles stand alone above eye level on single steel pillars—putting your message center stage with zero visual competition from neighboring ads. Ideal for busy intersections, flyover exits, and highway corridors, unipoles work equally well for short, high-impact launch bursts and continuous long-term visibility.</p>
+            <h3>Key Highlights</h3>
+            <ul><li><strong>Zero Surrounding Clutter:</strong> Dedicated standalone format keeps attention exclusively on one brand message.</li><li><strong>Day &amp; Night Presence:</strong> Available in non-lit daylight structures and illuminated backlit units for extended viewing hours.</li><li><strong>Fast Campaign Utility:</strong> Strong choice for tactical announcements, event countdowns, and localized brand dominance.</li></ul>
+            <p class="best"><strong>Best For:</strong> Automotive, electronics, educational institutes, fintech, and high-frequency city routes.</p>
+          </section>
+          <section class="offer outdoor" data-part="gantries">
+            <h2 class="serviceTitle">Gantries</h2>
+            <div class="art"><img class="illustration" loading="lazy" decoding="async" width="620" height="306" src="/outdoor/gantries.webp" alt="Overhead advertisement spanning a highway"></div>
+            <p class="summary">Overhead road-spanning double-sided billboards capturing commuters moving in both directions.</p>
+            <p>Gantries span directly over active roads and highway lanes, putting large-format brand messages directly in the natural line of sight of motorists and daily commuters. Because gantries carry double-sided displays, one placement works across both inbound and outbound traffic streams—delivering repeated exposure during weekday commutes and slow-moving junction stretches.</p>
+            <h3>Key Highlights</h3>
+            <ul><li><strong>Two-Way Traffic Capture:</strong> Double-sided layouts deliver impressions across opposite lanes simultaneously.</li><li><strong>Head-On Sightlines:</strong> Overhead positioning sits naturally within driver and passenger fields of view.</li><li><strong>Built for Repetition:</strong> Daily commuter corridors reinforce brand recall over multi-week and monthly runs.</li></ul>
+            <p class="best"><strong>Best For:</strong> Multi-month branding campaigns, city-entry corridors, hospitals, hospitality, and regional franchises.</p>
+          </section>
+          <section class="offer outdoor" data-part="kiosks">
+            <h2 class="serviceTitle">Pole Kiosks (Kiosk Advertising)</h2>
+            <div class="art"><img class="illustration" loading="lazy" decoding="async" width="620" height="306" src="/outdoor/kiosks.webp" alt="Matching posters on successive roadside poles"></div>
+            <p class="summary">Sequential street-level pole displays designed for repetitive recall along high-footfall stretches.</p>
+            <p>Pole kiosks turn consecutive street poles along a single road stretch into a rolling visual sequence. By repeating concise, coordinated creatives at regular intervals, a single drive or walk reinforces your message again and again—making kiosks one of the most practical formats for neighborhood dominance, directional retail pushes, and complementing larger hoarding campaigns.</p>
+            <h3>Key Highlights</h3>
+            <ul><li><strong>Repetitive "Hammering" Visibility:</strong> Consecutive placements along one corridor build instant frequency and recall.</li><li><strong>Directional &amp; Hyper-Local:</strong> Ideal for guiding pedestrians and drivers directly toward nearby stores, campuses, or event venues.</li><li><strong>Round-the-Clock Exposure:</strong> Street-level placement reaches both daytime commuters and evening foot traffic.</li></ul>
+            <p class="best"><strong>Best For:</strong> Store openings, coaching hubs, restaurants, exhibitions, and localized city offers.</p>
+          </section>
+          <section class="offer outdoor" data-part="gsrtc">
+            <h2 class="serviceTitle">GSRTC &amp; Bus Terminal Branding</h2>
+            <div class="art"><img class="illustration" loading="lazy" decoding="async" width="620" height="306" src="/outdoor/gsrtc.webp" alt="Illustrated advertising wrap on a bus at a terminal"></div>
+            <p class="summary">Transit media spanning state transport buses, terminals, waiting areas, and commuter entry points across Gujarat.</p>
+            <p>Public transport reaches diverse urban, semi-urban, and intercity audiences during high-dwell waiting and travel windows. We plan and execute integrated campaigns across Gujarat State Road Transport Corporation (GSRTC) bus exteriors and bus terminal spaces—combining eye-level backlit panels, platform boards, entry/exit signage, driveway kiosks, and terminal periphery hoardings to capture travelers from curb to boarding gate.</p>
+            <h3>Key Highlights</h3>
+            <ul><li><strong>High Dwell-Time Attention:</strong> Commuters waiting at platforms and terminals spend longer with visual messages than passing highway traffic.</li><li><strong>Multi-Touchpoint Coverage:</strong> Combine moving bus wraps with static waiting-area displays, stepper boards, and terminal gate signage.</li><li><strong>Intercity Reach:</strong> Connect urban hubs with Tier-2 and Tier-3 towns across Gujarat through one coordinated media plan.</li></ul>
+            <p class="best"><strong>Best For:</strong> FMCG, consumer durables, healthcare, government outreach, telecom, and regional retail chains.</p>
+          </section>
+          <section class="offer outdoor" data-part="rural">
+            <h2 class="serviceTitle">Rural &amp; Upcountry Branding</h2>
+            <div class="art"><img class="illustration" loading="lazy" decoding="async" width="620" height="306" src="/outdoor/rural.webp" alt="Roadside hoarding beside a village market"></div>
+            <p class="summary">Ground-level town-center hoardings, pickup stands, and regional transit branding beyond metro centers.</p>
+            <p>Growing demand in India increasingly comes from semi-urban towns and rural markets that metro-only campaigns miss. Our rural and upcountry media solutions help brands show up clearly in high-activity local touchpoints—including town-center hoardings, regional bus stands, shared pickup stops, and connecting highway routes—using crisp, locally relevant messaging that builds trust on the ground.</p>
+            <h3>Key Highlights</h3>
+            <ul><li><strong>Beyond Metro Boundaries:</strong> Expand distribution awareness into high-potential district towns, taluka centers, and feeder routes.</li><li><strong>Everyday Local Touchpoints:</strong> Leverage market squares, transit stops, and village/town connectors where people gather daily.</li><li><strong>Scalable Rollout:</strong> Start with select priority districts and expand regionally based on distribution readiness.</li></ul>
+            <p class="best"><strong>Best For:</strong> Agri-inputs, FMCG, two-wheelers, building materials, financial services, and regional healthcare.</p>
+          </section>
+          <section class="offer outdoor" data-part="bqs">
+            <h2 class="serviceTitle">Bus Queue Shelters (BQS)</h2>
+            <div class="art"><img class="illustration" loading="lazy" decoding="async" width="620" height="306" src="/outdoor/bqs.webp" alt="Backlit poster beside a bus shelter bench"></div>
+            <p class="summary">Illuminated, eye-level city bus shelter panels grouped into route- and audience-focused networks.</p>
+            <p>Bus Queue Shelters (BQS) place your brand directly at eye level along daily city commute stops, reaching both waiting passengers and passing vehicular traffic. Rather than treating shelters as isolated ad slots, we recommend curated route-based clusters matched to your target neighborhood, nearby offices, colleges, retail hubs, and residential zones—offering broad city coverage at an accessible budget.</p>
+            <h3>Key Highlights</h3>
+            <ul><li><strong>Route &amp; Zone Clustering:</strong> Group shelters around colleges, IT corridors, markets, or residential pockets to fit your audience.</li><li><strong>Accessible Citywide Scale:</strong> Achieve repeat city-level frequency without committing exclusively to premium highway billboards.</li><li><strong>Day &amp; Night Illumination:</strong> Backlit shelter panels keep creative crisp and readable after sunset.</li></ul>
+            <p class="best"><strong>Best For:</strong> App launches, quick-commerce, retail chains, healthcare clinics, events, and local brand awareness.</p>
+          </section>
+          <a class="cta" href="#contact">Let’s Talk</a>
+          <nav class="categories" aria-label="Service categories">
+            <a href="#digital">Digital Services</a>
+          </nav>
+        
+
+</article>
+<article id="digital" data-world="saturn" data-title="Digital Services" class="category">
+<small>Digital Services</small>
+
+          
+          <h2>Digital Services</h2>
+          <section class="offer" data-part="social">
+            <h2 class="serviceTitle">Social Media Marketing</h2>
+            <h3>Content people actually stop for.</h3>
+            <p>
+              We create posts and stories that feel at home on every platform
+              and sound like a person, not a brand.
+            </p>
+            <ul>
+              <li>Content strategy and monthly calendars</li>
+              <li>Reels, posts, stories and community management</li>
+              <li>Creator and influencer collaborations</li>
+              <li>Engagement and growth reports</li>
+            </ul>
+          </section>
+          <section class="offer" data-part="tech">
+            <h2 class="serviceTitle">Tech Development</h2>
+            <h3>Websites that feel good and convert.</h3>
+            <p>
+              Your website is often the first handshake. We build it fast,
+              simple and easy to trust.
+            </p>
+            <ul>
+              <li>Mobile-first website design and development</li>
+              <li>Landing pages and online stores</li>
+              <li>CRM, analytics and automation set-up</li>
+              <li>Ongoing maintenance and improvements</li>
+            </ul>
+          </section>
+          <section class="offer" data-part="performance">
+            <h2 class="serviceTitle">Performance Marketing</h2>
+            <h3>Every rupee tracked. Every result explained.</h3>
+            <p>
+              We run ads that are tested, measured and honestly reported, so you
+              always know where your money went.
+            </p>
+            <ul>
+              <li>Meta, Google and YouTube campaigns</li>
+              <li>Audience targeting and A/B testing</li>
+              <li>Conversion tracking and funnel optimisation</li>
+              <li>Clear reporting on ROI and ROAS</li>
+            </ul>
+          </section>
+          <section class="offer" data-part="search">
+            <h2 class="serviceTitle">SEO</h2>
+            <h3>Be there when they go looking.</h3>
+            <p>
+              People are already searching for what you offer. We help them find
+              you instead of someone else.
+            </p>
+            <ul>
+              <li>Keyword research and search-intent mapping</li>
+              <li>On-page and technical SEO</li>
+              <li>Content and blog strategy</li>
+              <li>Local SEO and Google Business Profile</li>
+            </ul>
+          </section>
+          <section class="offer" data-part="custom">
+            <h2 class="serviceTitle">Customised Solutions</h2>
+            <h3>Your goals are unique. Your plan should be too.</h3>
+            <p>
+              Not every business fits a package. Tell us where you are and where
+              you want to be, and we’ll build the path.
+            </p>
+            <ul>
+              <li>Tailor-made plans for your stage and budget</li>
+              <li>Mix-and-match combinations of our services</li>
+              <li>Marketing consulting and brand audits</li>
+              <li>Hands-on support for launches and rebrands</li>
+            </ul>
+          </section>
+          <a class="cta" href="#contact">Let’s Talk</a>
+          <nav class="categories" aria-label="Service categories">
+            <a href="#offline">Physical Services</a>
+          </nav>
+        
+
+</article>
+<article id="solutions" data-world="uranus" data-title="Customised Solutions">
+<small>Customised Solutions</small>
+
+            <h3>Your goals are unique. Your plan should be too.</h3>
+            <p>
+              Not every business fits a package. Tell us where you are and where
+              you want to be, and we’ll build the path.
+            </p>
+            <ul>
+              <li>Tailor-made plans for your stage and budget</li>
+              <li>Mix-and-match combinations of our services</li>
+              <li>Marketing consulting and brand audits</li>
+              <li>Hands-on support for launches and rebrands</li>
+            </ul>
+          <a class="cta" href="#contact">Let’s Talk</a>
+
+</article>
+<article id="branding" data-world="neptune" data-title="Branding & Strategy">
+<small>Branding & Strategy</small>
+
+            <h3>Become a brand people believe in.</h3>
+            <p>
+              Before the logo and the colours, we work out who you are and why
+              anyone should care.
+            </p>
+            <ul>
+              <li>Brand positioning, voice and messaging</li>
+              <li>Logo and visual identity</li>
+              <li>Market, competitor and audience research</li>
+              <li>Go-to-market and growth roadmaps</li>
+            </ul>
+          <a class="cta" href="#contact">Let’s Talk</a>
+
+</article>
+<article id="theory" data-world="pluto" data-title="The Viral Theory">
+<small>The Viral Theory</small>
+
+          <h1>Data finds your people. Emotion wins them.</h1>
+          <p>
+            We’re The Viral Theory, a marketing agency that pairs hard numbers
+            with real human feeling, so your brand doesn’t just get seen. It
+            gets remembered.
+          </p>
+          <a class="cta" href="#contact">Start Your Growth Story</a>
+          <a href="#services">See What We Do</a>
+        
+
+</article>
+<article id="directory">
+          <img class="menu-logo" src="/client.svg" alt="Adarsh Tiwari Ventures. The Viral Theory. What you see we create." />
+          <nav aria-label="Website">
+            <a href="#">Home</a><a href="#theory">The Viral Theory</a>
+            <a href="#about">About Us</a><a href="#why">Why Us?</a>
+            <a href="#process">Our Process</a><a href="#contact">Contact Us</a>
+            <a href="#services">All Services</a><button id="help">How to explore</button>
+          </nav>
+          <div class="serviceGroups">
+            <div><a href="#offline">Physical Services</a><nav class="serviceIndex" aria-label="Physical services"></nav></div>
+            <div><a href="#digital">Digital Services</a><nav class="serviceIndex" aria-label="Digital services"></nav></div>
           </div>
-        </details>
-        <h2>Have a brand you believe in? Let’s grow it together.</h2>
-        <p>Tell us your story. We’ll show you where it can go.</p>
-        <form>
-          <label
-            >Name<input
-              name="name"
-              required
-              maxlength="100"
-              autocomplete="name" /></label
-          ><label
-            >Email<input
-              name="email"
-              type="email"
-              required
-              maxlength="254"
-              autocomplete="email" /></label
-          ><label
-            >Message<textarea
-              name="message"
-              required
-              maxlength="3000"
-            ></textarea></label
-          ><input hidden name="website" tabindex="-1" /><button class="cta">
-            Let’s Talk</button
-          ><output role="status"></output>
-        </form>
-      </article>
-      <article id="services">
-        <h2>What we do</h2>
-        <p>Everything your brand needs to be noticed, trusted and chosen.</p>
-        <nav>
-          <a href="#mercury"><small>Mercury</small>Social Media Marketing</a
-          ><a href="#venus"><small>Venus</small>Design &amp; Print Media</a
-          ><a href="#earth"><small>Earth</small>Tech Development</a
-          ><a href="#mars"><small>Mars</small>Branding &amp; Strategy</a
-          ><a href="#jupiter"><small>Jupiter</small>Performance Marketing</a
-          ><a href="#saturn"><small>Saturn</small>SEO</a
-          ><a href="#uranus"><small>Uranus</small>Customised Solutions</a>
-        </nav>
-      </article>
-      <article id="directory">
-        <nav>
-          <a href="#">Home</a><a href="#services">Services</a
-          ><a href="#why">Why Us</a><a href="#pluto">Let’s Talk</a>
-        </nav>
-        <nav>
-          <a href="#sun"><small>Sun</small>The Viral Theory</a
-          ><a href="#mercury"><small>Mercury</small>Social Media Marketing</a
-          ><a href="#venus"><small>Venus</small>Design &amp; Print Media</a
-          ><a href="#earth"><small>Earth</small>Tech Development</a
-          ><a href="#mars"><small>Mars</small>Branding &amp; Strategy</a
-          ><a href="#jupiter"><small>Jupiter</small>Performance Marketing</a
-          ><a href="#saturn"><small>Saturn</small>SEO</a
-          ><a href="#uranus"><small>Uranus</small>Customised Solutions</a
-          ><a href="#neptune"><small>Neptune</small>About</a
-          ><a href="#pluto"><small>Pluto</small>Contact</a
-          ><a href="#belt">Asteroid belt</a>
-        </nav>
-      </article>
-      <article id="belt"></article>
-      <footer>
-        Where data meets emotion.
-        <nav>
-          <a href="#">Home</a> <a href="#neptune">About</a>
-          <a href="#services">Services</a> <a href="#why">Why Us</a>
-          <a href="#pluto">Contact</a>
-        </nav>
-        © 2026 The Viral Theory. All rights reserved.
-      </footer>
-    </main>
+          <label class="display-mode">Display mode
+            <select id="quality"><option value="auto">Auto</option><option value="lite">Lite</option><option value="3d">3D</option></select>
+          </label>
+        </article>
+        <article id="belt"></article>
+        <footer><nav class="networks" aria-label="Social media"><a aria-label="Contact Us" href="#contact"><img alt="" src="/icons/envelope.svg"></a><a aria-label="Instagram" href="#"><img alt="" src="/icons/instagram.svg"></a><a aria-label="Facebook" href="#"><img alt="" src="/icons/facebook-f.svg"></a><a aria-label="LinkedIn" href="#"><img alt="" src="/icons/linkedin-in.svg"></a></nav>
+<nav aria-label="Footer"><a href="#about">About</a><a href="#contact">Contact</a><a href="#services">Services</a></nav>
+<div>Where data meets emotion.<br>© 2026 The Viral Theory. All rights reserved.</div></footer>
+      </main>
+    </div>
     <script type="module" src="/main.ts"></script>
   </body>
 </html>

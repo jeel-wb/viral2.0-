@@ -1,10 +1,15 @@
+import { balanced } from "./quality";
 import * as T from "three";
 export function space(
   scene: T.Scene,
   earth: T.Group,
+  maxTextureSize: number,
   tex: (s: string) => T.Texture,
+  density:{value:number},
 ) {
-  const galaxy = tex("stars_milky_way.jpg");
+  const galaxy = tex(
+    !balanced && maxTextureSize >= 8192 ? "milky8.jpg" : "stars_milky_way.jpg",
+  );
   const sky = new T.Mesh(
     new T.SphereGeometry(490, 96, 64),
     new T.ShaderMaterial({
@@ -17,7 +22,7 @@ export function space(
  void main(){
  vec3 g=pow(texture2D(galaxy,coord).rgb,vec3(.52));
  float cloud=exp(-abs(coord.y-.5)*21.);
- vec3 c=vec3(.012,.029,.066)+g*vec3(2.25,2.28,2.15)+cloud*vec3(.033,.056,.092);
+ vec3 c=vec3(.009,.014,.038)+g*vec3(1.93,1.99,2.11)+cloud*vec3(.011,.018,.027);
  gl_FragColor=vec4(c/(1.+.65*c),1.);}`,
     }),
   );
@@ -29,7 +34,7 @@ export function space(
     positions = [],
     colors = [],
     sizes = [];
-  for (let i = 0; i < 13500; i++) {
+  for (let i = 0; i < (balanced ? 1100 : innerWidth < 740 ? 5400 : 15500); i++) {
     const d = 35 + Math.random() * 220;
     positions.push(
       (Math.random() - 0.5) * d * 1.8,
@@ -38,7 +43,7 @@ export function space(
     );
     const color = new T.Color([0xffdfa3, 0xf9f6ff, 0xa3d9ff, 0xffffff][i % 4]);
     colors.push(color.r, color.g, color.b);
-    sizes.push(0.72 + Math.random() ** 7 * 2.6 + (i % 89 === 0 ? 8 : 0));
+    sizes.push(1.05 + Math.random() ** 7 * 1.9 + (i % 89 === 0 ? 8 : 0));
   }
   field.setAttribute("position", new T.Float32BufferAttribute(positions, 3));
   field.setAttribute("color", new T.Float32BufferAttribute(colors, 3));
@@ -52,15 +57,69 @@ export function space(
         depthWrite: false,
         blending: T.AdditiveBlending,
         vertexColors: true,
-        uniforms: { time },
-        vertexShader: `attribute float size; varying vec3 tint;uniform float time;
+        uniforms: { time,density },
+        vertexShader: `attribute float size; varying vec3 tint;uniform float density;uniform float time;
  void main(){vec4 p=modelViewMatrix*vec4(position,1.);gl_Position=projectionMatrix*p;
- gl_PointSize=size*clamp(130./max(1.,-p.z),.65,1.45);
+ gl_PointSize=size*density*clamp(130./max(1.,-p.z),.65,1.45);
  tint=color*(.65+.23*sin(time*1.6+position.x))*smoothstep(5.,35.,-p.z);}`,
-        fragmentShader: `varying vec3 tint;void main(){vec2 q=abs(gl_PointCoord-.5)*2.;float r=length(q);float a=exp(-r*r*7.)+.36*exp(-min(q.x,q.y)*28.)*(1.-smoothstep(.0,1.,r));gl_FragColor=vec4(tint,a);}`,
+        fragmentShader: `varying vec3 tint;void main(){vec2 q=abs(gl_PointCoord-.5)*2.;float r=length(q);if(r>1.)discard;float a=exp(-r*r*7.)+.36*exp(-min(q.x,q.y)*28.)*(1.-smoothstep(.0,1.,r));gl_FragColor=vec4(tint,a);}`,
       }),
     ),
   );
+  const galaxies = new T.Group();
+  scene.add(galaxies);
+  const spirals = [
+    [-0.325, 0.126, 0.051, -0.32],
+    [0.295, 0.14, 0.036, 0.45],
+    [0.21, -0.165, 0.063, -0.48],
+    [-0.19, -0.132, 0.024, 0.7],
+    [0.025, 0.19, 0.022, 0.08],
+  ];
+  const spiralMaterial = new T.ShaderMaterial({
+    uniforms:{density},
+    depthWrite: false,
+    transparent: true,
+    blending: T.AdditiveBlending,
+    vertexColors: true,
+    vertexShader:
+      "uniform float density;varying vec3 v;void main(){v=color;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_PointSize=2.*density;}",
+    fragmentShader:
+      "varying vec3 v;void main(){vec2 q=gl_PointCoord-.5;gl_FragColor=vec4(v,exp(-15.*dot(q,q))*.115);}",
+  });
+  for (const [x, y, r, tilt] of spirals) {
+    const arms = x < 0 ? 2 : 3;
+    const amount = Math.round(
+      (balanced ? 900 : innerWidth < 740 ? 3400 : 10200) * Math.pow(r / 0.05, 1.5),
+    );
+    const points = [],
+      tints = [];
+    for (let j = 0; j < amount; j++) {
+      const radius = Math.random() ** 1.26;
+      const a =
+        radius * (x < 0 ? 4.2 : 5.6) +
+        ((j % arms) * 2 * Math.PI) / arms +
+        Math.random() * (j % 4 === 0 ? 6 : 1.53) +
+        Math.random() * 0.46;
+      points.push(
+        radius * Math.cos(a),
+        radius * Math.sin(a) * (0.42 + tilt * 0.4),
+        (Math.random() - 0.5) * 0.035,
+      );
+      tints.push(
+        (0.84 - radius * 0.5) * (1 - radius * 0.75),
+        (0.66 - radius * 0.21) * (1 - radius * 0.6),
+        (0.43 + radius * 0.28) * (1 - radius * 0.6),
+      );
+    }
+    const geom = new T.BufferGeometry();
+    geom.setAttribute("position", new T.Float32BufferAttribute(points, 3));
+    geom.setAttribute("color", new T.Float32BufferAttribute(tints, 3));
+    const group = new T.Points(geom, spiralMaterial);
+    group.position.set(x * 190, y * 190, -190);
+    group.scale.setScalar(r * 190);
+    group.rotation.z = tilt;
+    galaxies.add(group);
+  }
   const moonMap = tex("moon.jpg");
   const moon = new T.Mesh(
     new T.SphereGeometry(0.225, 48, 32),
@@ -122,8 +181,11 @@ export function space(
     roughness: 1,
     flatShading: true,
   });
-  for (let i = 0; i < 54; i++) {
-    const rock = new T.Mesh(stone, material),
+  const rocks = new T.InstancedMesh(stone,material,balanced ? 12 : 54);
+  const transforms:T.Object3D[]=[];
+  debris.add(rocks);
+  for (let i = 0; i < rocks.count; i++) {
+    const rock = new T.Object3D(),
       z = 28 + Math.random() * 43;
     const k = (110 - z) / 110;
     rock.position.set(
@@ -134,15 +196,20 @@ export function space(
     const s = (i % 9 === 0 ? 1.24 : 0.15 + Math.random() * 0.51) * k;
     rock.scale.set(s, s * 0.64, s * 0.78);
     rock.rotation.set(i, i * 5, 2 * i);
-    debris.add(rock);
+    transforms.push(rock);
   }
   return (
     clock: number,
     travel: number,
     camera: T.Camera,
     portrait: boolean,
+    isolated: boolean,
   ) => {
+    sat.visible = moon.visible = debris.visible = !isolated;
     sky.position.copy(camera.position);
+    galaxies.position.copy(camera.position);
+    galaxies.rotation.z = portrait ? 1.28 : 0;
+    galaxies.rotation.y = 0.035 * travel + Math.sin(clock * 0.017) * 0.026;
     sky.rotation.set(
       0.13 + travel * 0.075,
       1.58 + clock * 0.0008 + travel * 0.14,
@@ -152,10 +219,13 @@ export function space(
     time.value = clock;
     dust.rotation.z = clock * 0.0009;
     debris.rotation.z = Math.sin(clock * 0.035) * 0.095 + travel * 0.13;
-    debris.children.forEach((r, i) => {
+    if(!isolated)transforms.forEach((r, i) => {
       r.rotation.x = i + clock * 0.12;
       r.rotation.y = i * 5 + clock * 0.09;
+      r.updateMatrix();
+      rocks.setMatrixAt(i,r.matrix);
     });
+    if(!isolated)rocks.instanceMatrix.needsUpdate=true;
     const a = clock * 0.16 + 3.39,
       b = clock * 0.41 + 0.64;
     moon.position.set(

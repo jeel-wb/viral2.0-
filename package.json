@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "node qa.mjs",
+    "test": "node contact.test.js && node qa-explore.mjs",
     "dev": "vite",
-    "build": "tsc --noEmit && vite build --outDir dist/client && mkdir -p dist/server && cp worker.js dist/server/index.js"
+    "build": "tsc --noEmit && vite build --outDir dist/client && node -e \"const fs=require('node:fs');fs.mkdirSync('dist/server',{recursive:true});fs.copyFileSync('worker.js','dist/server/index.js')\""
   },
   "keywords": [],
   "author": "",

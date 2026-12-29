@@ -1,0 +1,104 @@
+.display-mode {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: #e1ecff;
+  margin: 16px 0;
+}
+#quality {
+  max-width: 100%;
+  padding: 10px 12px;
+  min-height: 44px;
+  font: inherit;
+  color: white;
+  background: #0c1928;
+  border: 1px solid #ffffff55;
+  border-radius: 12px;
+}
+body.balanced #cinema {
+  background: #05070d;
+}
+body.balanced main.ready:not(.flight),
+body.balanced button,
+body.balanced main .expand {
+  backdrop-filter: none !important;
+}
+body.lite #experience * {
+  backdrop-filter: none !important;
+}
+body.lite.single #targets {
+  display: block;
+  padding: 0;
+  overflow: hidden;
+}
+body.lite.single #targets a.active {
+  position: absolute;
+  display: block;
+  overflow: hidden;
+}
+body.lite.single #targets a.active img {
+  position: absolute;
+  width: max(130vw, 96dvh);
+  max-width: none;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+}
+body.lite.single #targets a.active[href="#saturn"] img {
+  top: -42%;
+}
+body.lite:not(.single) #targets {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(5, minmax(0, 1fr));
+  padding: 14dvh 4vw;
+  gap: 4px;
+}
+body.lite:not(.single) #targets a {
+  width: 100%;
+  justify-content: center;
+  min-height: 0;
+  height: 100%;
+}
+body.lite:not(.single) #targets a img {
+  width: min(10vw, 9dvh, 76px);
+}
+body.lite:not(.single) #targets span {
+  margin: 0;
+  letter-spacing: 0.04em;
+  font-size: clamp(11px, 1.7vw, 15px);
+}
+@media (orientation: landscape) {
+  body.lite:not(.single) #targets {
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    padding: 19dvh 4vw;
+  }
+  body.lite:not(.single) #targets a {
+    flex-direction: column;
+    gap: 4px;
+  }
+  body.lite:not(.single) #targets a img {
+    width: min(12vw, 17dvh, 120px);
+  }
+}
+body.lite #dock #explore {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+body.lite #dock #full {
+  margin-left: auto;
+}
+body.lite.single #targets a.active::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 25%, #000719b0);
+}
+body.lite #targets a:focus-visible {
+  outline: 2px solid #79dce8;
+}
